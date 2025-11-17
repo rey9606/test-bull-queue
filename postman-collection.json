@@ -1,0 +1,55 @@
+{
+  "info": {
+    "_postman_id": "YOUR_COLLECTION_ID",
+    "name": "Bull Queue Test",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_collection_id": "YOUR_COLLECTION_ID"
+  },
+  "item": [
+    {
+      "name": "Get Hello",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:{{PORT}}/",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "{{PORT}}",
+          "path": [
+            ""
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Add Job to Queue",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:{{PORT}}/add-job",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "{{PORT}}",
+          "path": [
+            "add-job"
+          ]
+        }
+      },
+      "response": []
+    }
+  ],
+  "variable": [
+    {
+      "key": "PORT",
+      "value": "3000",
+      "type": "string"
+    }
+  ]
+}
